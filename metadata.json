@@ -1,0 +1,8 @@
+{
+  "name": "كابتن | شريك المذاكرة",
+  "description": "شريك مذاكرة لطلاب الثانوية العامة المصرية: اختبارات تدريجية، تلقين سقراطي، تحليل أنماط الأخطاء، ومتابعة خطة الـ 70 يوم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
